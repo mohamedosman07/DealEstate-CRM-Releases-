@@ -1,7 +1,1 @@
-{
-  "version": "0.2.107",
-  "versionCode": 108,
-  "apkUrl": "https://github.com/mohamedosman07/DealEstate-CRM-Releases-/releases/latest/download/deal-estate-crm.apk",
-  "notes": "DealEstate CRM Native Flutter update",
-  "mandatory": false
-}
+{"version":"0.2.108","versionCode":109,"apkUrl":"https://github.com/mohamedosman07/DealEstate-CRM-Releases-/releases/latest/download/deal-estate-crm.apk","notes":"Native Flutter update with dashboard preferences, overdue follow-up handling, reminder improvements, and team permission refinements.","mandatory":false,"sha256":"C94858E2485F3DB8E6E09289AD7FC84EBA6DE9C1C95CD486CEEBF95F2ACE9635"}
