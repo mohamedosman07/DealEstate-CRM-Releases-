@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.118",
-    "versionCode":  118,
-    "apkUrl":  "https://github.com/mohamedosman07/DealEstate-CRM-Releases-/releases/latest/download/deal-estate-crm.apk",
-    "notes":  "Full Categories in Link Categories \u0026 Dashboard Preferences (never hardcoded, All Leads always protected), deletable Active Leads with safe reassignment to All Leads \u0026 Audit Log, All Leads single/bulk Assign reusing existing permissions with server-side RPC \u0026 Audit Log, responsive mobile Bulk Actions bar with zero clipping (AR/EN \u0026 Dark/Light), Excel (.xlsx) \u0026 CSV Import Leads in Side Drawer with destination category selector, Auto-place new leads in Fresh Leads toggle in CRM Settings, and hardened Migration 005.",
-    "mandatory":  false,
-    "sha256":  "6C74F4EA742C64614135499EBCE8BCB062AB112A0088A2C7E67B93FC06211AA4"
+  "version": "0.2.119",
+  "versionCode": 119,
+  "apkUrl": "https://github.com/mohamedosman07/DealEstate-CRM-Releases-/releases/latest/download/deal-estate-crm.apk",
+  "notes": "DealEstate CRM Flutter update",
+  "mandatory": false,
+  "sha256": "13A1660948024B5EA53F2C25C9A5ACC8E2660C2718642195E2058AFF841B146C"
 }
