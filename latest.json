@@ -1,8 +1,8 @@
 {
-  "version": "0.2.111",
-  "versionCode": 112,
+  "version": "0.2.112",
+  "versionCode": 113,
   "apkUrl": "https://github.com/mohamedosman07/DealEstate-CRM-Releases-/releases/latest/download/deal-estate-crm.apk",
-  "notes": "Phase 2: Reliable Android reminder notifications (foreground, background, closed, reboot); unified Back Navigation with preserved tab state; Custom Lead Fields management; Engaz-inspired UX redesign with true AMOLED Black (#000000) Dark Mode.",
+  "notes": "Standalone delete_leads permission managed exclusively by the verified Primary Admin (admin@dealestate.com) for Sales, Managers, or Admins; server-side RPC enforcement with mandatory transactional Audit Log and full-name confirmation.",
   "mandatory": false,
-  "sha256": "E5CD3422BAB92A9C6122DE8AB19CC7517E362B776378B992AFEF826284592D1A"
+  "sha256": "2B51BAE9C48AADA3C493D3745F368D474201970A7BB50E8876BA583472A1622D"
 }
