@@ -1,8 +1,8 @@
 {
-  "version": "0.2.113",
-  "versionCode": 114,
-  "apkUrl": "https://github.com/mohamedosman07/DealEstate-CRM-Releases-/releases/latest/download/deal-estate-crm.apk",
-  "notes": "Server-side lead full-name confirmation in delete_lead_permanently RPC, dynamic removal of all direct DELETE policies on leads, hardened Primary Admin & delete_leads permission enforcement with transactional Audit Log.",
-  "mandatory": false,
-  "sha256": "DA147B242530C6529B7FA110FE27032DFDBE3915023F3BBEDF8AE2E3A5CA1680"
+    "version":  "0.2.114",
+    "versionCode":  115,
+    "apkUrl":  "https://github.com/mohamedosman07/DealEstate-CRM-Releases-/releases/latest/download/deal-estate-crm.apk",
+    "notes":  "Full Liquid Glass UI redesign (AMOLED Black #000000 \u0026 Pure Crystal Light Glass #FFFFFF), new full-bleed DealEstate Adaptive App Icon, Primary-Admin-only org-wide app icon \u0026 brand logo sync, unified Lead Categories (Single Source of Truth), Action Options management, and granular least-privilege admin permissions.",
+    "mandatory":  false,
+    "sha256":  "8473E26E13FC4E984368D5270B166DE38D58CD923F0221127C6C79C10B0EC381"
 }
