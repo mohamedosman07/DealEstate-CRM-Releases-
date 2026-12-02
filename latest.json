@@ -1,8 +1,8 @@
 {
-  "version": "0.2.109",
-  "versionCode": 110,
+  "version": "0.2.110",
+  "versionCode": 111,
   "apkUrl": "https://github.com/mohamedosman07/DealEstate-CRM-Releases-/releases/latest/download/deal-estate-crm.apk",
-  "notes": "Redesigned Manage Team cards, clickable Dashboard categories (All/Active/Fresh/Closed/Delay) configurable in CRM Settings, unified Save Action & Follow-up calendar flow, fixed Android reminder notifications, and hardened In-App Update with app-private cache streaming and signing verification.",
+  "notes": "Hardened In-App Update with stage diagnostics, Copy log, latest.json fallback, and fresh Package Installer launch; clickable customizable Dashboard categories; unified Save Action & Follow-up; dynamic Delay; fixed Android reminders; redesigned Manage Team.",
   "mandatory": false,
-  "sha256": "ACC69377E2F5983684B29484E5AB523C2B4F9091E8AEA68D83CAD9F74C45D7F7"
+  "sha256": "197E7656A57EC91613DA4B8551EF307F1D7B96F80A8CC08648F700E9FD0309EE"
 }
