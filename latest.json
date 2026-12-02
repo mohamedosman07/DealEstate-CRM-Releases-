@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.115",
-    "versionCode":  116,
+    "version":  "0.2.116",
+    "versionCode":  117,
     "apkUrl":  "https://github.com/mohamedosman07/DealEstate-CRM-Releases-/releases/latest/download/deal-estate-crm.apk",
-    "notes":  "Company Profile \u0026 org-wide App Icon sync fix, removed LIQUID CRM / GLASS OS text while preserving Liquid Glass design, customizable Dashboard Cards \u0026 per-category placement, Action-to-Category auto-mapping without altering Lead Status, fixed Manage Team Counts, and visible Delete Lead button in All Leads \u0026 Lead Details exclusively for Primary Admin and explicitly granted users.",
+    "notes":  "Fixed Dashboard Cards \u0026 Placement (always populated with full Add/Edit/Delete/Reorder/Visibility/Category placement), unified Custom Lead Fields into Dashboard Cards, linked Dashboard Cards to live DB Actions, added Primary Admin atomic Bulk Delete Leads (Select Mode, Select All visible, Delete Selected, Cancel), added Notifications Mark all read button that clears the red unread dot, and updated Home branding subtitle to Deal Estate CRM.",
     "mandatory":  false,
-    "sha256":  "BEB1EEBE3C9D38887E42172C2EDF945ED0F70154C16EB766F9046F45CA26105A"
+    "sha256":  "E661FBF76714AC301F9EE71DC6B7DE3252794534C3EB634A2F918AB767E06D3A"
 }
