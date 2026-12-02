@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.116",
-    "versionCode":  117,
+    "version":  "0.2.118",
+    "versionCode":  118,
     "apkUrl":  "https://github.com/mohamedosman07/DealEstate-CRM-Releases-/releases/latest/download/deal-estate-crm.apk",
-    "notes":  "Fixed Dashboard Cards \u0026 Placement (always populated with full Add/Edit/Delete/Reorder/Visibility/Category placement), unified Custom Lead Fields into Dashboard Cards, linked Dashboard Cards to live DB Actions, added Primary Admin atomic Bulk Delete Leads (Select Mode, Select All visible, Delete Selected, Cancel), added Notifications Mark all read button that clears the red unread dot, and updated Home branding subtitle to Deal Estate CRM.",
+    "notes":  "Full Categories in Link Categories \u0026 Dashboard Preferences (never hardcoded, All Leads always protected), deletable Active Leads with safe reassignment to All Leads \u0026 Audit Log, All Leads single/bulk Assign reusing existing permissions with server-side RPC \u0026 Audit Log, responsive mobile Bulk Actions bar with zero clipping (AR/EN \u0026 Dark/Light), Excel (.xlsx) \u0026 CSV Import Leads in Side Drawer with destination category selector, Auto-place new leads in Fresh Leads toggle in CRM Settings, and hardened Migration 005.",
     "mandatory":  false,
-    "sha256":  "E661FBF76714AC301F9EE71DC6B7DE3252794534C3EB634A2F918AB767E06D3A"
+    "sha256":  "6C74F4EA742C64614135499EBCE8BCB062AB112A0088A2C7E67B93FC06211AA4"
 }
