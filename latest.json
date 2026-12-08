@@ -1,8 +1,8 @@
 {
-  "version": "0.2.119",
-  "versionCode": 119,
-  "apkUrl": "https://github.com/mohamedosman07/DealEstate-CRM-Releases-/releases/latest/download/deal-estate-crm.apk",
-  "notes": "DealEstate CRM Flutter update",
-  "mandatory": false,
-  "sha256": "13A1660948024B5EA53F2C25C9A5ACC8E2660C2718642195E2058AFF841B146C"
+    "version":  "0.2.120",
+    "versionCode":  120,
+    "apkUrl":  "https://github.com/mohamedosman07/DealEstate-CRM-Releases-/releases/latest/download/deal-estate-crm.apk",
+    "notes":  "Full Arabic Localization \u0026 RTL across all screens and dynamic labels, Branded Splash Screen (Mekky Estate / Deal Estate CRM) with zero white flash, Smart Answered/No Answer comments preserving manual text, Deduplicated Action names, Immutable Created By in Lead Details, Sales Reports defaulting to Today with Top Sales leaderboard, and Full Shared Resale Module (Add/Edit/Delete units \u0026 multi-photo gallery with Download and Manager-only delete RBAC backed by Migration 006).",
+    "mandatory":  false,
+    "sha256":  "841F20BF9802A1227A17B9EB37C3E22E6CAB87FB8C516155D664C1927082A446"
 }
