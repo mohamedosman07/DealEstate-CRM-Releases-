@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.120",
-    "versionCode":  120,
+    "version":  "0.2.121",
+    "versionCode":  121,
     "apkUrl":  "https://github.com/mohamedosman07/DealEstate-CRM-Releases-/releases/latest/download/deal-estate-crm.apk",
-    "notes":  "Full Arabic Localization \u0026 RTL across all screens and dynamic labels, Branded Splash Screen (Mekky Estate / Deal Estate CRM) with zero white flash, Smart Answered/No Answer comments preserving manual text, Deduplicated Action names, Immutable Created By in Lead Details, Sales Reports defaulting to Today with Top Sales leaderboard, and Full Shared Resale Module (Add/Edit/Delete units \u0026 multi-photo gallery with Download and Manager-only delete RBAC backed by Migration 006).",
+    "notes":  "Resale Unit Price (EGP / ج.م) on cards \u0026 details, Available/Sold unit status with green/red badges, Mark as Sold / Mark as Available audited via Migration 007 with photo preservation, and per-user customizable Dashboard Shortcuts including direct Resale access.",
     "mandatory":  false,
-    "sha256":  "841F20BF9802A1227A17B9EB37C3E22E6CAB87FB8C516155D664C1927082A446"
+    "sha256":  "900BEA424333C98127B3593151304D9B5E11694C77C5C5D4F3366C5C44C56662"
 }
