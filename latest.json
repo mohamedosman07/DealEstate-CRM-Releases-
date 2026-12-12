@@ -1,8 +1,8 @@
 {
-  "version": "0.2.122",
-  "versionCode": 122,
-  "apkUrl": "https://github.com/mohamedosman07/DealEstate-CRM-Releases-/releases/latest/download/deal-estate-crm.apk",
-  "notes": "DealEstate CRM Flutter update",
-  "mandatory": false,
-  "sha256": "42E8A79203DCD55377811D5004BF93FBC21592D7BFC402A3B0CC7D2D490B175A"
+    "version":  "0.2.123",
+    "versionCode":  123,
+    "apkUrl":  "https://github.com/mohamedosman07/DealEstate-CRM-Releases-/releases/latest/download/deal-estate-crm.apk",
+    "notes":  "Projects \u0026 AI v2: Real Free-Tier AI Chat, Hierarchical Egypt Geo, Resilient Discovery Worker, Separated Market Pricing \u0026 GUI Review Queue",
+    "mandatory":  false,
+    "sha256":  "4E3BD47501BE95D277D3B98916B3AB2D9BF23B57B070F4807ABEB73FB96040BE"
 }
