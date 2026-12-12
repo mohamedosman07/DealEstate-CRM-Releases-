@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.123",
-    "versionCode":  123,
+    "version":  "0.2.124",
+    "versionCode":  124,
     "apkUrl":  "https://github.com/mohamedosman07/DealEstate-CRM-Releases-/releases/latest/download/deal-estate-crm.apk",
-    "notes":  "Projects \u0026 AI v2: Real Free-Tier AI Chat, Hierarchical Egypt Geo, Resilient Discovery Worker, Separated Market Pricing \u0026 GUI Review Queue",
+    "notes":  "Fixed Discovery HTTP 500, upgraded AI Chat to Llama 4 Scout with closest-match search \u0026 source-verified pricing, and fixed multiline RTL chat input",
     "mandatory":  false,
-    "sha256":  "4E3BD47501BE95D277D3B98916B3AB2D9BF23B57B070F4807ABEB73FB96040BE"
+    "sha256":  "DB8865A64C2DF9F10A6805A7FBE17C338D7949C6C5621E49CB64FAEC88645172"
 }
