@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.121",
-    "versionCode":  121,
-    "apkUrl":  "https://github.com/mohamedosman07/DealEstate-CRM-Releases-/releases/latest/download/deal-estate-crm.apk",
-    "notes":  "Resale Unit Price (EGP / ج.م) on cards \u0026 details, Available/Sold unit status with green/red badges, Mark as Sold / Mark as Available audited via Migration 007 with photo preservation, and per-user customizable Dashboard Shortcuts including direct Resale access.",
-    "mandatory":  false,
-    "sha256":  "900BEA424333C98127B3593151304D9B5E11694C77C5C5D4F3366C5C44C56662"
+  "version": "0.2.122",
+  "versionCode": 122,
+  "apkUrl": "https://github.com/mohamedosman07/DealEstate-CRM-Releases-/releases/latest/download/deal-estate-crm.apk",
+  "notes": "DealEstate CRM Flutter update",
+  "mandatory": false,
+  "sha256": "42E8A79203DCD55377811D5004BF93FBC21592D7BFC402A3B0CC7D2D490B175A"
 }
