@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.124",
-    "versionCode":  124,
+    "version":  "0.2.125",
+    "versionCode":  125,
     "apkUrl":  "https://github.com/mohamedosman07/DealEstate-CRM-Releases-/releases/latest/download/deal-estate-crm.apk",
-    "notes":  "Fixed Discovery HTTP 500, upgraded AI Chat to Llama 4 Scout with closest-match search \u0026 source-verified pricing, and fixed multiline RTL chat input",
+    "notes":  "4-layer Projects \u0026 AI: Live Web Market Search (Nawy + Property Finder + Egypt Real Estate News), Priced Discovery v4, and Collapsible AI Chat UI",
     "mandatory":  false,
-    "sha256":  "DB8865A64C2DF9F10A6805A7FBE17C338D7949C6C5621E49CB64FAEC88645172"
+    "sha256":  "C667B64570F56AEC565245907B6E6CB00E29B7CEE08E7E393E74893AD38B36F3"
 }
