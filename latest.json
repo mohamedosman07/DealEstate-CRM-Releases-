@@ -1,8 +1,8 @@
 {
-    "version":  "0.2.125",
-    "versionCode":  125,
+    "version":  "0.2.126",
+    "versionCode":  126,
     "apkUrl":  "https://github.com/mohamedosman07/DealEstate-CRM-Releases-/releases/latest/download/deal-estate-crm.apk",
-    "notes":  "4-layer Projects \u0026 AI: Live Web Market Search (Nawy + Property Finder + Egypt Real Estate News), Priced Discovery v4, and Collapsible AI Chat UI",
+    "notes":  "Developers Directory (133 verified developers \u0026 276 projects), Price/m2 metrics, Migration 010, and major Web/iOS Safari Skwasm performance upgrade",
     "mandatory":  false,
-    "sha256":  "C667B64570F56AEC565245907B6E6CB00E29B7CEE08E7E393E74893AD38B36F3"
+    "sha256":  "04B286CA92830F30CAD760F799809F85D8E20FD341E5B2A72D6B1D3295F22340"
 }
