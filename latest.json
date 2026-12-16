@@ -1,8 +1,9 @@
 {
-    "version":  "0.2.126",
-    "versionCode":  126,
-    "apkUrl":  "https://github.com/mohamedosman07/DealEstate-CRM-Releases-/releases/latest/download/deal-estate-crm.apk",
-    "notes":  "Developers Directory (133 verified developers \u0026 276 projects), Price/m2 metrics, Migration 010, and major Web/iOS Safari Skwasm performance upgrade",
-    "mandatory":  false,
-    "sha256":  "04B286CA92830F30CAD760F799809F85D8E20FD341E5B2A72D6B1D3295F22340"
+    "version":  "0.2.127",
+    "versionCode":  127,
+    "notes":  "Review Queue Bulk Approval (Approve Selected \u0026 Approve All across all pages, conflict/RBAC guards, audit log) + Mobile Web smoothness upgrades.",
+    "apkUrl":  "https://github.com/mohamedosman07/DealEstate-CRM-Releases-/releases/download/v0.2.127/DealEstate-CRM-v0.2.127.apk",
+    "sha256":  "74d440552df3015f2d3f4d05067b6af716fcd458e17744e73b1e5ec2f0d1d5e6",
+    "size":  68015262,
+    "publishedAt":  "2026-12-16T04:18:01Z"
 }
