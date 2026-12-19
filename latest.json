@@ -1,8 +1,8 @@
 {
-  "version": "0.2.129",
-  "versionCode": 129,
+  "version": "0.2.130",
+  "versionCode": 130,
   "apkUrl": "https://github.com/mohamedosman07/DealEstate-CRM-Releases-/releases/latest/download/deal-estate-crm.apk",
   "notes": "DealEstate CRM Flutter update",
   "mandatory": false,
-  "sha256": "534023D01A867B3D9515D74D9C68840782DABF27D16A6250669E35DC981B4E02"
+  "sha256": "800735712F4F33F7D8880BC27E724089785630371B177AC79AB8744722EF5BE8"
 }
