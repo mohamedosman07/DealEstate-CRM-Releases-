@@ -1,8 +1,8 @@
 {
-  "version": "0.2.138",
-  "versionCode": 138,
+  "version": "0.2.139",
+  "versionCode": 139,
   "apkUrl": "https://github.com/mohamedosman07/DealEstate-CRM-Releases-/releases/latest/download/deal-estate-crm.apk",
   "notes": "DealEstate CRM update",
   "mandatory": false,
-  "sha256": "8145FC6DA073A3C41D3C89AC02570D1A33D98A4973EC38A3AE4A1790095A81A1"
+  "sha256": "716497AFE05C3C420446B0DB66FF19186B633831F77079103CA8DAA86CD79846"
 }
